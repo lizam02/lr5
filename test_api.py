@@ -1,4 +1,4 @@
-/*import requests
+import requests
 
 BASE_URL = "https://jsonplaceholder.typicode.com"
 TIMEOUT = 10
